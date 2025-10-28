@@ -1,0 +1,867 @@
+@import url(font.css);
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    overflow-x: hidden;
+    flex-direction: column;
+    font-family: 'Brioni Pro', serif;
+
+    background-color: #D6D6D8;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+}
+
+.section {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+#section1 {
+    height: 919px;
+}
+
+#section2 {
+    height: 2637px;
+}
+
+#section3 {
+    height: 822px;
+}
+
+#section4 {
+    height: 914px;
+    background-image: url("../stuff/brick_wall.png");
+}
+
+#section5 {
+    height: 1158px;
+}
+
+#section6 {
+    height: 1079px;
+}
+
+#section7 {
+    height: 791px;
+}
+
+#section8 {
+    height: 311px;
+    background-image: url("../stuff/stone_end.png");
+}
+
+.default_text {
+    z-index: 1;
+}
+
+.amth {
+    position: absolute;
+    top: 300px;
+}
+
+.text-amth1 {
+    position: absolute;
+    background-color: #FF5029;
+    width: 356px;
+    height: 48px;
+    text-align: center;
+    font-size: 48px;
+    rotate: 2deg;
+    left: 94px;
+    top: 650px;
+}
+
+.text-amth2 {
+    position: absolute;
+    background-color: #FF5029;
+    width: 200px;
+    height: 49px;
+    text-align: center;
+    font-size: 48px;
+    rotate: 2deg;
+    left: 165px;
+    top: 695px;
+}
+
+.stone1, .stone2, .stone3, .stone4, .stone5, .stone6, .stone7, .stone8, .stone9 {
+    position: absolute;
+    z-index: 999;
+}
+
+.stone1 {
+    left: 131px;
+    top: 141px;
+}
+
+.stone2 {
+    left: 300px;
+    top: 141px;
+}
+
+.stone3 {
+    left: 423px;
+    top: 114px;
+}
+
+.stone4 {
+    left: 553px;
+    top: 138px;
+}
+
+.stone5 {
+    left: 687px;
+    top: 145px;
+}
+
+.stone6 {
+    left: 823px;
+    top: 128px;
+}
+
+.stone7 {
+    left: 957px;
+    top: 156px;
+}
+
+.stone8 {
+    left: 1053px;
+    top: 150px;
+}
+
+.stone9 {
+    left: 1140px;
+    top: 130px;
+}
+
+h1 {
+    z-index: 999;
+    position: absolute;
+    font-weight: bold;
+    transition: color .3s ease, text-shadow .3s ease;
+}
+
+.stone-text1 {
+    font-size: 181px;
+    left: 174px;
+    top: 145px;
+}
+
+.stone-text2 {
+    font-size: 156px;
+    left: 318px;
+    top: 174px;
+}
+
+.stone-text3 {
+    font-size: 157px;
+    left: 470px;
+    top: 128px;
+}
+
+.stone-text4 {
+    font-size: 139px;
+    left: 581px;
+    top: 165px;
+}
+
+.stone-text5 {
+    font-size: 143px;
+    left: 715px;
+    top: 186px;
+}
+
+.stone-text6 {
+    font-size: 157px;
+    left: 859px;
+    top: 135px;
+}
+
+.stone-text7 {
+    font-size: 103px;
+    left: 1003px;
+    top: 176px;
+}
+
+.stone-text8 {
+    font-size: 103px;
+    left: 1105px;
+    top: 186px;
+}
+
+.stone-text9 {
+    font-size: 103px;
+    left: 1202px;
+    top: 177px;
+}
+
+#section1:has(h1:hover) h1 {
+    color: #FF5029;
+    text-shadow: 0 0 6px rgba(250, 96, 96, .6),
+    0 0 12px rgba(250, 96, 96, .5),
+    0 0 24px rgba(250, 96, 96, .4),
+    0 0 48px rgba(250, 96, 96, .3);
+}
+
+.cloud1, .cloud2 {
+    width: 271px;
+    height: 119px;
+    position: absolute;
+    z-index: 9999;
+}
+
+.cloud1 {
+    left: 94px;
+    top: 31px;
+    animation: cloudMove2 3s ease-in-out infinite alternate;
+}
+
+.cloud2 {
+    left: 1189px;
+    top: 91px;
+    animation: cloudMove1 3s ease-in-out infinite alternate;
+}
+
+@keyframes cloudMove1 {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-40px);
+    }
+}
+
+@keyframes cloudMove2 {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(40px);
+    }
+}
+
+.text-background1, .text-background2 {
+    position: absolute;
+    font-size: 350px;
+    letter-spacing: -0.125em;
+    white-space: nowrap;
+    color: rgba(0, 0, 0, 0.07);
+    left: -65px;
+    animation: fontSwap 45s steps(8, end) infinite;
+}
+
+@keyframes fontSwap {
+    0% {
+        font-weight: 300;
+        font-style: normal;
+        letter-spacing: -0.125em;
+    }
+    12.5% {
+        font-weight: 300;
+        font-style: italic;
+        letter-spacing: -0.05em;
+    }
+    25% {
+        font-weight: 400;
+        font-style: normal;
+        letter-spacing: -0.125em;
+    }
+    37.5% {
+        font-weight: 400;
+        font-style: italic;
+        letter-spacing: -0.05em;
+    }
+    50% {
+        font-weight: 500;
+        font-style: normal;
+        letter-spacing: -0.125em;
+    }
+    62.5% {
+        font-weight: 500;
+        font-style: italic;
+        letter-spacing: -0.05em;
+    }
+    75% {
+        font-weight: 700;
+        font-style: normal;
+        letter-spacing: -0.125em;
+    }
+    87.5% {
+        font-weight: 700;
+        font-style: italic;
+        letter-spacing: -0.05em;
+    }
+    100% {
+        font-weight: 300;
+        font-style: normal;
+        letter-spacing: -0.125em;
+    }
+}
+
+.text-background1 {
+    top: -70px;
+}
+
+.text-background2 {
+    top: 171px;
+}
+
+.info-text1, .info-text2, .info-text3 {
+    color: black;
+    position: absolute;
+    font-size: 40px;
+    line-height: 1.1em;
+    font-weight: 300;
+}
+
+.info-text1 {
+    left: 85px;
+    top: 259px;
+    rotate: 4deg;
+    width: 735px;
+}
+
+.info-text2 {
+    left: 600px;
+    top: 1342px;
+    height: 176px;
+    rotate: -2deg;
+}
+
+.info-text3 {
+    left: 87px;
+    top: 1760px;
+    width: 863px;
+}
+
+.column1_1 {
+    position: absolute;
+    z-index: 100;
+    width: 350px;
+    height: 753px;
+    left: 87px;
+    top: 782px;
+    filter: drop-shadow(-32px 12px 0 rgba(255, 80, 41, 0.7));
+}
+
+.column1_2 {
+    position: absolute;
+    width: 350px;
+    height: 439px;
+    left: 87px;
+    top: 472px;
+    animation: rotateColumn 5s ease-in-out infinite alternate;
+    filter: drop-shadow(-32px 12px 0 rgba(255, 80, 41, 0.7));
+}
+
+@keyframes rotateColumn {
+    0% {
+        transform-origin: center bottom;
+        rotate: -5deg;
+    }
+    100% {
+        transform-origin: center bottom;
+        rotate: 5deg;
+    }
+}
+
+.column2 {
+    position: absolute;
+    width: 604px;
+    height: 1061px;
+    left: 875px;
+    top: 1614px;
+}
+
+.face {
+    position: absolute;
+    width: 694px;
+    height: 1272px;
+    left: 760px;
+    z-index: 100;
+}
+
+.stone-table-text {
+    color: black;
+    width: 1230px;
+}
+
+.stone-table {
+    font-size: 35px;
+    display: flex;
+    flex-direction: column;
+
+    position: absolute;
+    left: 84px;
+    top: 91px;
+    width: 1301px;
+    height: 640px;
+    background: url("../stuff/text-stone.png") center/cover no-repeat;
+
+    padding-left: 50px;
+    padding-top: 38px;
+
+    animation: tableGlow 0.7s ease-in-out alternate infinite;
+}
+
+@keyframes tableGlow {
+    0% {
+        filter: brightness(1);
+    }
+    100% {
+        filter: brightness(1.2);
+    }
+}
+
+p {
+    z-index: 1;
+    color: white;
+    font-size: 36px;
+}
+
+.circle {
+    position: absolute;
+    left: 1060px;
+    top: 612px;
+    width: 45px;
+    height: 45px;
+    animation: eyeMove 12s ease-in-out infinite;
+}
+
+.circle1, .circle2, .circle3, .circle4, .circle5, .circle6, .circle7 {
+    position: absolute;
+    background-color: #FF5029;
+    border-radius: 50%;
+}
+
+.circle1 {
+    left: 913px;
+    top: 354px;
+    width: 316px;
+    height: 316px;
+}
+
+.circle2 {
+    left: 718px;
+    top: 133px;
+    width: 212px;
+    height: 212px;
+}
+
+.circle3 {
+    left: 473px;
+    top: 421px;
+    width: 152px;
+    height: 152px;
+}
+
+.circle4 {
+    left: 802px;
+    top: 651px;
+    width: 152px;
+    height: 152px;
+}
+
+.circle5 {
+    left: 980px;
+    top: 160px;
+    width: 100px;
+    height: 100px;
+}
+
+.circle6 {
+    left: 340px;
+    top: 300px;
+    width: 100px;
+    height: 100px;
+}
+
+.circle7 {
+    left: 950px;
+    top: 850px;
+    width: 100px;
+    height: 100px;
+}
+
+@keyframes eyeMove {
+    0% {
+        transform: translate(0, 0);
+    }
+    25% {
+        transform: translate(9px, -0.5px);
+    }
+    50% {
+        transform: translate(20px, -2px);
+    }
+    75% {
+        transform: translate(9px, -1.5px);
+    }
+    100% {
+        transform: translate(0, 0);
+    }
+}
+
+.letters-on-wall {
+    animation: textLight 3s ease-in-out infinite alternate;
+}
+
+@keyframes textLight {
+    0% {
+        color: white;
+        text-shadow: 0 0 6px rgb(232, 232, 232);
+    }
+    33% {
+        color: #adadad;
+    }
+    66% {
+        color: #808080;
+    }
+    100% {
+        color: #6c6c6c;
+    }
+}
+
+#wall-letter1 {
+    position: absolute;
+    font-size: 110px;
+    left: 447px;
+    top: 274px;
+}
+
+#wall-letter2 {
+    position: absolute;
+    font-size: 75px;
+    left: 875px;
+    top: 283px;
+}
+
+#wall-letter3 {
+    position: absolute;
+    font-size: 70px;
+    left: 678px;
+    top: 398px;
+}
+
+#wall-letter4 {
+    position: absolute;
+    font-size: 50px;
+    left: 995px;
+    top: 415px;
+}
+
+#wall-letter5 {
+    position: absolute;
+    font-size: 55px;
+    left: 375px;
+    top: 515px;
+}
+
+#wall-letter6 {
+    position: absolute;
+    font-size: 80px;
+    left: 568px;
+    top: 607px;
+}
+
+#wall-letter7 {
+    position: absolute;
+    font-size: 60px;
+    left: 892px;
+    top: 617px;
+}
+
+.magic-stone {
+    position: absolute;
+    width: 700px;
+    height: 973px;
+    left: 385px;
+    top: 90px;
+}
+
+.letters-on-stone {
+    position: absolute;
+    color: black;
+}
+
+#stone-letter1 {
+    font-size: 100px;
+    left: 767px;
+    top: 195px;
+}
+
+#stone-letter2 {
+    font-size: 130px;
+    left: 523px;
+    top: 425px;
+}
+
+#stone-letter3 {
+    font-size: 150px;
+    left: 808px;
+    top: 651px;
+}
+
+.rotator {
+    background-color: #FF5029;
+    position: absolute;
+    font-size: 50px;
+    left: 1150px;
+    top: 70px;
+    animation: changeText 13s infinite;
+    z-index: 999;
+    rotate: 7deg;
+    text-align: right;
+}
+
+.rotator::after {
+    content: "Bold";
+    font-weight: 700;
+    font-style: normal;
+    animation: changeText 8s infinite;
+}
+
+@keyframes changeText {
+    0%, 12% {
+        content: "Bold";
+        font-weight: 700;
+        font-style: normal;
+    }
+    13%, 25% {
+        content: "Bold Italic";
+        font-weight: 700;
+        font-style: italic;
+    }
+    26%, 38% {
+        content: "Medium";
+        font-weight: 500;
+        font-style: normal;
+    }
+    39%, 51% {
+        content: "Medium Italic";
+        font-weight: 500;
+        font-style: italic;
+    }
+    52%, 64% {
+        content: "Regular";
+        font-weight: 400;
+        font-style: normal;
+    }
+    65%, 77% {
+        content: "Regular Italic";
+        font-weight: 400;
+        font-style: italic;
+    }
+    78%, 90% {
+        content: "Light";
+        font-weight: 300;
+        font-style: normal;
+    }
+    91%, 100% {
+        content: "Light Italic";
+        font-weight: 300;
+        font-style: italic;
+    }
+}
+
+.text-stone1, .text-stone2, .text-stone3, .text-stone4, .text-stone5, .text-stone6 {
+    position: absolute;
+    background-color: #FF5029;
+    text-align: center;
+    font-size: 40px;
+}
+
+.text-stone1 {
+    width: 480px;
+    height: 50px;
+    left: 800px;
+    top: 350px;
+}
+
+.text-stone2 {
+    width: 183px;
+    height: 45px;
+    left: 1040px;
+    top: 399px;
+}
+
+.text-stone3 {
+    width: 250px;
+    height: 42px;
+    left: 300px;
+    top: 300px;
+}
+
+.text-stone4 {
+    width: 150px;
+    height: 45px;
+    left: 335px;
+    top: 340px;
+}
+
+.text-stone5 {
+    width: 250px;
+    height: 42px;
+    left: 650px;
+    top: 800px;
+}
+
+.text-stone6 {
+    width: 240px;
+    height: 45px;
+    left: 700px;
+    top: 841px;
+}
+
+.text-sec6 {
+    position: absolute;
+    font-weight: 300;
+    font-size: 40px;
+    line-height: 1.1em;
+    width: 800px;
+    left: 44px;
+    top: 35px;
+    color: black;
+}
+
+.amth1 {
+    position: absolute;
+    width: 1317px;
+    height: 930px;
+    left: 116px;
+    top: 114px;
+}
+
+.amth-letter1 {
+    font-style: normal;
+    font-weight: 300;
+    position: absolute;
+    font-size: 400px;
+    color: black;
+    left: 946px;
+    top: -26px;
+}
+
+.amth-letter2 {
+    font-style: normal;
+    font-weight: 300;
+    position: absolute;
+    font-size: 400px;
+    color: black;
+    left: 235px;
+    top: 275px;
+}
+
+.amth-letter3 {
+    font-style: normal;
+    font-weight: 300;
+    position: absolute;
+    font-size: 400px;
+    color: black;
+    left: 824px;
+    top: 558px;
+}
+
+.helmet {
+    position: absolute;
+    width: 112px;
+    height: 210px;
+    left: 965px;
+    top: 56px;
+}
+
+.end-text {
+    position: absolute;
+    font-weight: 300;
+    color: black;
+}
+
+#end1 {
+    left: 394px;
+    top: 134px;
+    letter-spacing: 0.03em;
+    font-size: 80px;
+}
+
+#end2 {
+    left: 680px;
+    top: 230px;
+    letter-spacing: -0.04em;
+    font-size: 60px;
+}
+
+.example1 {
+    position: absolute;
+    left: 59px;
+    top: 34px;
+    width: 483px;
+    height: 724px;
+}
+
+.example2 {
+    position: absolute;
+    left: 610px;
+    top: 34px;
+    width: 802px;
+    height: 724px;
+}
+
+.visit {
+    position: absolute;
+    color: #404540;
+    font-weight: 300;
+    font-size: 100px;
+    letter-spacing: 0.21em;
+    left: 137px;
+    top: 49px;
+}
+
+.greece {
+    position: absolute;
+    color: #D3D3D5;
+    font-weight: 400;
+    font-size: 80px;
+    letter-spacing: 0.21em;
+    left: 102px;
+    top: 649px;
+}
+
+.glad, .date, .entry, .coliseum {
+    color: #404540;
+    position: absolute;
+    font-weight: 300;
+}
+
+.glad {
+    font-size: 75px;
+    left: 924px;
+    top: 62px;
+}
+
+.date {
+    font-size: 50px;
+    letter-spacing: 0.09em;
+    left: 1112px;
+    top: 123px;
+}
+
+.entry {
+    left: 1194px;
+    top: 178px;
+    font-size: 40px;
+}
+
+.coliseum {
+    font-size: 64px;
+    letter-spacing: 0.4em;
+    left: 648px;
+    top: 662px;
+}

@@ -1,0 +1,55 @@
+@font-face {
+    font-family: "Brioni Pro";
+    src: url("../font/BrioniPro-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Brioni Pro";
+    src: url("../font/BrioniPro-Italic.ttf") format("truetype");
+    font-weight: 400;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: "Brioni Pro";
+    src: url("../font/BrioniPro-Medium.ttf") format("truetype");
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Brioni Pro";
+    src: url("../font/BrioniPro-MediumItalic.ttf") format("truetype");
+    font-weight: 500;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: "Brioni Pro";
+    src: url("../font/BrioniPro-Light.ttf") format("truetype");
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Brioni Pro";
+    src: url("../font/BrioniPro-LightItalic.ttf") format("truetype");
+    font-weight: 300;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: "Brioni Pro";
+    src: url("../font/BrioniPro-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Brioni Pro";
+    src: url("../font/BrioniPro-BoldItalic.ttf") format("truetype");
+    font-weight: 700;
+    font-style: italic;
+}
